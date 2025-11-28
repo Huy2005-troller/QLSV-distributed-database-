@@ -1,0 +1,68 @@
+@model ClubManagement.Models.SinhVien
+@{
+    ViewData["Title"] = "Thêm sinh viên";
+}
+
+<h2><i class="fas fa-plus-circle me-2"></i>Thêm sinh viên mới</h2>
+
+<div class="card shadow-sm mt-4">
+    <div class="card-body">
+        <form asp-action="Create" method="post">
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label asp-for="MaSV" class="form-label">Mã sinh viên</label>
+                    <input asp-for="MaSV" class="form-control" required />
+                    <span asp-validation-for="MaSV" class="text-danger"></span>
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="HoTen" class="form-label">Họ tên</label>
+                    <input asp-for="HoTen" class="form-control" required />
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <label asp-for="Phai" class="form-label">Phái</label>
+                    <select asp-for="Phai" class="form-select" required>
+                        <option value="">-- Chọn --</option>
+                        <option value="Nam">Nam</option>
+                        <option value="Nữ">Nữ</option>
+                    </select>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <label asp-for="NgaySinh" class="form-label">Ngày sinh</label>
+                    <input asp-for="NgaySinh" type="date" class="form-control" required />
+                    <span asp-validation-for="NgaySinh" class="text-danger"></span>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <label asp-for="HocBong" class="form-label">Học bổng</label>
+                    <input asp-for="HocBong" type="number" class="form-control" />
+                </div>
+            </div>
+            
+            <div class="mb-3">
+                <label asp-for="MaLop" class="form-label">Lớp</label>
+                <select asp-for="MaLop" class="form-select" required>
+                    <option value="">-- Chọn lớp --</option>
+                    @foreach (var lop in ViewBag.DanhSachLop)
+                    {
+                        <option value="@lop.MaLop">@lop.TenLop (@lop.Khoa)</option>
+                    }
+                </select>
+            </div>
+            
+            <div class="d-flex gap-2">
+                <button type="submit" class="btn btn-primary">
+                    <i class="fas fa-save me-2"></i>Lưu
+                </button>
+                <a asp-action="Index" class="btn btn-secondary">
+                    <i class="fas fa-arrow-left me-2"></i>Quay lại
+                </a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

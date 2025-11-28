@@ -1,0 +1,117 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = ClubManagement
+build_property.RootNamespace = ClubManagement
+build_property.ProjectDir = D:\D RIEL\HK1-Year3\PhanTan\web qlsv\CSDLPT-CLBNangKhieu\ClubManagement\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\D RIEL\HK1-Year3\PhanTan\web qlsv\CSDLPT-CLBNangKhieu\ClubManagement
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[D:/D RIEL/HK1-Year3/PhanTan/web qlsv/CSDLPT-CLBNangKhieu/ClubManagement/Views/DangKy/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFuZ0t5XENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/D RIEL/HK1-Year3/PhanTan/web qlsv/CSDLPT-CLBNangKhieu/ClubManagement/Views/DangKy/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFuZ0t5XERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/D RIEL/HK1-Year3/PhanTan/web qlsv/CSDLPT-CLBNangKhieu/ClubManagement/Views/DangKy/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFuZ0t5XEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/D RIEL/HK1-Year3/PhanTan/web qlsv/CSDLPT-CLBNangKhieu/ClubManagement/Views/DangKy/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRGFuZ0t5XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/D RIEL/HK1-Year3/PhanTan/web qlsv/CSDLPT-CLBNangKhieu/ClubManagement/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/D RIEL/HK1-Year3/PhanTan/web qlsv/CSDLPT-CLBNangKhieu/ClubManagement/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/D RIEL/HK1-Year3/PhanTan/web qlsv/CSDLPT-CLBNangKhieu/ClubManagement/Views/Lop/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9wXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/D RIEL/HK1-Year3/PhanTan/web qlsv/CSDLPT-CLBNangKhieu/ClubManagement/Views/Lop/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9wXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/D RIEL/HK1-Year3/PhanTan/web qlsv/CSDLPT-CLBNangKhieu/ClubManagement/Views/Lop/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9wXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/D RIEL/HK1-Year3/PhanTan/web qlsv/CSDLPT-CLBNangKhieu/ClubManagement/Views/Lop/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9wXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/D RIEL/HK1-Year3/PhanTan/web qlsv/CSDLPT-CLBNangKhieu/ClubManagement/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/D RIEL/HK1-Year3/PhanTan/web qlsv/CSDLPT-CLBNangKhieu/ClubManagement/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/D RIEL/HK1-Year3/PhanTan/web qlsv/CSDLPT-CLBNangKhieu/ClubManagement/Views/SinhVien/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2luaFZpZW5cQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/D RIEL/HK1-Year3/PhanTan/web qlsv/CSDLPT-CLBNangKhieu/ClubManagement/Views/SinhVien/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2luaFZpZW5cRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/D RIEL/HK1-Year3/PhanTan/web qlsv/CSDLPT-CLBNangKhieu/ClubManagement/Views/SinhVien/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2luaFZpZW5cRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/D RIEL/HK1-Year3/PhanTan/web qlsv/CSDLPT-CLBNangKhieu/ClubManagement/Views/SinhVien/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2luaFZpZW5cSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/D RIEL/HK1-Year3/PhanTan/web qlsv/CSDLPT-CLBNangKhieu/ClubManagement/Views/TruyVan/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJ1eVZhblxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/D RIEL/HK1-Year3/PhanTan/web qlsv/CSDLPT-CLBNangKhieu/ClubManagement/Views/TruyVan/Query1.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJ1eVZhblxRdWVyeTEuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/D RIEL/HK1-Year3/PhanTan/web qlsv/CSDLPT-CLBNangKhieu/ClubManagement/Views/TruyVan/Query2.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJ1eVZhblxRdWVyeTIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/D RIEL/HK1-Year3/PhanTan/web qlsv/CSDLPT-CLBNangKhieu/ClubManagement/Views/TruyVan/Query3.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJ1eVZhblxRdWVyeTMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/D RIEL/HK1-Year3/PhanTan/web qlsv/CSDLPT-CLBNangKhieu/ClubManagement/Views/TruyVan/Query4.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJ1eVZhblxRdWVyeTQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/D RIEL/HK1-Year3/PhanTan/web qlsv/CSDLPT-CLBNangKhieu/ClubManagement/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/D RIEL/HK1-Year3/PhanTan/web qlsv/CSDLPT-CLBNangKhieu/ClubManagement/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/D RIEL/HK1-Year3/PhanTan/web qlsv/CSDLPT-CLBNangKhieu/ClubManagement/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-qig08jt5y1

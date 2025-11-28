@@ -1,0 +1,42 @@
+@model IEnumerable<ClubManagement.Models.DangKy>
+
+@{
+    ViewData["Title"] = "Danh sách đăng ký học";
+}
+
+<h1>Danh sách đăng ký học</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Thêm mới</a>
+</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>@Html.DisplayNameFor(model => model.MaSV)</th>
+            <th>@Html.DisplayNameFor(model => model.HoTenSV)</th>
+            <th>@Html.DisplayNameFor(model => model.MaMon)</th>
+            <th>@Html.DisplayNameFor(model => model.Diem1)</th>
+            <th>@Html.DisplayNameFor(model => model.Diem2)</th>
+            <th>@Html.DisplayNameFor(model => model.Diem3)</th>
+            <th>Thao tác</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.MaSV</td>
+                <td>@item.HoTenSV</td>
+                <td>@item.MaMon</td>
+                <td>@item.Diem1</td>
+                <td>@item.Diem2</td>
+                <td>@item.Diem3</td>
+                <td>
+                    <a asp-action="Edit" asp-route-maSV="@item.MaSV" asp-route-maMon="@item.MaMon" class="btn btn-sm btn-warning">Sửa</a>
+                    <a asp-action="Delete" asp-route-maSV="@item.MaSV" asp-route-maMon="@item.MaMon" class="btn btn-sm btn-danger">Xóa</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,56 @@
+@model IEnumerable<ClubManagement.Models.DangKy>
+
+@{
+    ViewData["Title"] = "Truy vấn 2: Điểm của sinh viên";
+}
+
+<h1>Truy vấn 2: Điểm của sinh viên trong tất cả các môn học</h1>
+
+<div class="row">
+    <div class="col-md-6">
+        <form method="post">
+            <div class="form-group mb-3">
+                <label for="maSV">Nhập mã sinh viên:</label>
+                <input type="text" class="form-control" id="maSV" name="maSV" value="@ViewBag.MaSV" required />
+            </div>
+            <button type="submit" class="btn btn-primary">Tìm kiếm</button>
+            <a asp-action="Index" class="btn btn-secondary">Quay lại</a>
+        </form>
+    </div>
+</div>
+
+@if (Model != null && Model.Any())
+{
+    <div class="mt-4">
+        <h3>Kết quả cho sinh viên: @ViewBag.MaSV</h3>
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th>Mã môn</th>
+                    <th>Điểm lần 1</th>
+                    <th>Điểm lần 2</th>
+                    <th>Điểm lần 3</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@item.MaMon</td>
+                        <td>@item.Diem1</td>
+                        <td>@item.Diem2</td>
+                        <td>@item.Diem3</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}
+else if (ViewBag.MaSV != null)
+{
+    <div class="mt-4">
+        <div class="alert alert-warning">
+            Không tìm thấy điểm cho sinh viên @ViewBag.MaSV
+        </div>
+    </div>
+}

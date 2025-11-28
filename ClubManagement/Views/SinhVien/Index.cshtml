@@ -1,0 +1,54 @@
+@model IEnumerable<ClubManagement.Models.SinhVien>
+@{
+    ViewData["Title"] = "Danh sách sinh viên";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h2><i class="fas fa-user-graduate me-2"></i>Danh sách sinh viên</h2>
+    <a asp-action="Create" class="btn btn-primary">
+        <i class="fas fa-plus me-2"></i>Thêm sinh viên
+    </a>
+</div>
+
+<div class="card shadow-sm">
+    <div class="card-body">
+        <div class="table-responsive">
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>Mã SV</th>
+                        <th>Họ tên</th>
+                        <th>Phái</th>
+                        <th>Ngày sinh</th>
+                        <th>Lớp</th>
+                        <th>Khoa</th>
+                        <th>Học bổng</th>
+                        <th style="width: 150px;">Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>@item.MaSV</td>
+                            <td>@item.HoTen</td>
+                            <td>@item.Phai</td>
+                            <td>@item.NgaySinh.ToString("dd/MM/yyyy")</td>
+                            <td>@item.TenLop</td>
+                            <td><span class="badge bg-info">@item.Khoa</span></td>
+                            <td>@(item.HocBong?.ToString("N0") ?? "0") VNĐ</td>
+                            <td>
+                                <a asp-action="Edit" asp-route-id="@item.MaSV" class="btn btn-sm btn-warning">
+                                    <i class="fas fa-edit"></i>
+                                </a>
+                                <a asp-action="Delete" asp-route-id="@item.MaSV" class="btn btn-sm btn-danger">
+                                    <i class="fas fa-trash"></i>
+                                </a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

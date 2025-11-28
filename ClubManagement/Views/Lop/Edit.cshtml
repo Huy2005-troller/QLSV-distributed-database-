@@ -1,0 +1,49 @@
+@model ClubManagement.Models.Lop
+@{
+    ViewData["Title"] = "Sửa lớp học";
+}
+
+<h2><i class="fas fa-edit me-2"></i>Sửa thông tin lớp học</h2>
+
+<div class="card shadow-sm mt-4">
+    <div class="card-body">
+        <form asp-action="Edit" method="post">
+            <div class="mb-3">
+                <label asp-for="MaLop" class="form-label">Mã lớp</label>
+                <input asp-for="MaLop" class="form-control" readonly />
+            </div>
+            
+            <div class="mb-3">
+                <label asp-for="TenLop" class="form-label">Tên lớp</label>
+                <input asp-for="TenLop" class="form-control" required />
+                <span asp-validation-for="TenLop" class="text-danger"></span>
+            </div>
+            
+            <div class="mb-3">
+                <label asp-for="Khoa" class="form-label">Khoa</label>
+                <select asp-for="Khoa" class="form-select" required>
+                    <option value="Công nghệ thông tin">Công nghệ thông tin</option>
+                    <option value="Kinh tế">Kinh tế</option>
+                    <option value="Cơ khí">Cơ khí</option>
+                </select>
+                <span asp-validation-for="Khoa" class="text-danger"></span>
+                <small class="text-muted">
+                    <i class="fas fa-info-circle"></i> Khi thay đổi khoa, tất cả sinh viên và đăng ký của lớp sẽ được chuyển sang site mới
+                </small>
+            </div>
+            
+            <div class="d-flex gap-2">
+                <button type="submit" class="btn btn-primary">
+                    <i class="fas fa-save me-2"></i>Cập nhật
+                </button>
+                <a asp-action="Index" class="btn btn-secondary">
+                    <i class="fas fa-arrow-left me-2"></i>Quay lại
+                </a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

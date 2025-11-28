@@ -1,0 +1,53 @@
+@model ClubManagement.Models.DangKy
+
+@{
+    ViewData["Title"] = "Sửa đăng ký học";
+}
+
+<h1>Sửa đăng ký học</h1>
+
+<hr />
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Edit">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            
+            <div class="form-group mb-3">
+                <label asp-for="MaSV" class="control-label"></label>
+                <input asp-for="MaSV" class="form-control" readonly />
+            </div>
+            
+            <div class="form-group mb-3">
+                <label asp-for="MaMon" class="control-label"></label>
+                <input asp-for="MaMon" class="form-control" readonly />
+            </div>
+            
+            <div class="form-group mb-3">
+                <label asp-for="Diem1" class="control-label"></label>
+                <input asp-for="Diem1" class="form-control" type="number" step="0.01" min="0" max="10" />
+                <span asp-validation-for="Diem1" class="text-danger"></span>
+            </div>
+            
+            <div class="form-group mb-3">
+                <label asp-for="Diem2" class="control-label"></label>
+                <input asp-for="Diem2" class="form-control" type="number" step="0.01" min="0" max="10" />
+                <span asp-validation-for="Diem2" class="text-danger"></span>
+            </div>
+            
+            <div class="form-group mb-3">
+                <label asp-for="Diem3" class="control-label"></label>
+                <input asp-for="Diem3" class="form-control" type="number" step="0.01" min="0" max="10" />
+                <span asp-validation-for="Diem3" class="text-danger"></span>
+            </div>
+            
+            <div class="form-group">
+                <input type="submit" value="Lưu" class="btn btn-primary" />
+                <a asp-action="Index" class="btn btn-secondary">Quay lại</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

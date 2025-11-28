@@ -1,0 +1,35 @@
+@model IEnumerable<ClubManagement.Models.DiemTrungBinhCaoNhatViewModel>
+
+@{
+    ViewData["Title"] = "Truy vấn 3: Điểm trung bình cao nhất mỗi khoa";
+}
+
+<h1>Truy vấn 3: Sinh viên có điểm trung bình cao nhất mỗi khoa</h1>
+
+<p>
+    <a asp-action="Index" class="btn btn-secondary">Quay lại</a>
+</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Khoa</th>
+            <th>Mã sinh viên</th>
+            <th>Họ tên</th>
+            <th>Điểm trung bình</th>
+            <th>Tổng số môn</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Khoa</td>
+                <td>@item.MaSV</td>
+                <td>@item.HoTen</td>
+                <td>@item.DiemTrungBinh.ToString("F2")</td>
+                <td>@item.TongSoMon</td>
+            </tr>
+        }
+    </tbody>
+</table>

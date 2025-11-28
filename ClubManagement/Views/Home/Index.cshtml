@@ -1,0 +1,122 @@
+﻿@{
+    ViewData["Title"] = "Trang chủ";
+}
+
+<div class="text-center mb-5">
+    <h1 class="display-4 fw-bold" style="color: #1e3c72;">
+        <i class="fas fa-graduation-cap me-3"></i>
+        Hệ thống quản lý sinh viên
+    </h1>
+    <p class="lead text-muted">Đồ án môn học: Cơ sở dữ liệu phân tán</p>
+</div>
+
+<div class="row g-4 mb-5">
+    <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0" style="transition: transform 0.3s;">
+            <div class="card-body text-center p-4">
+                <div class="mb-3">
+                    <i class="fas fa-school fa-3x" style="color: #1e3c72;"></i>
+                </div>
+                <h5 class="card-title fw-bold">Quản lý lớp học</h5>
+                <p class="card-text text-muted">Thêm, sửa, xóa và xem danh sách các lớp học</p>
+                <a asp-controller="Lop" asp-action="Index" class="btn btn-primary">
+                    <i class="fas fa-arrow-right me-2"></i>Truy cập
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0" style="transition: transform 0.3s;">
+            <div class="card-body text-center p-4">
+                <div class="mb-3">
+                    <i class="fas fa-user-graduate fa-3x" style="color: #2a5298;"></i>
+                </div>
+                <h5 class="card-title fw-bold">Quản lý sinh viên</h5>
+                <p class="card-text text-muted">Thêm, sửa, xóa và xem thông tin sinh viên</p>
+                <a asp-controller="SinhVien" asp-action="Index" class="btn btn-primary">
+                    <i class="fas fa-arrow-right me-2"></i>Truy cập
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card h-100 shadow-sm border-0" style="transition: transform 0.3s;">
+            <div class="card-body text-center p-4">
+                <div class="mb-3">
+                    <i class="fas fa-clipboard-list fa-3x" style="color: #3d6cb9;"></i>
+                </div>
+                <h5 class="card-title fw-bold">Quản lý đăng ký học</h5>
+                <p class="card-text text-muted">Quản lý điểm thi của sinh viên</p>
+                <a asp-controller="DangKy" asp-action="Index" class="btn btn-primary">
+                    <i class="fas fa-arrow-right me-2"></i>Truy cập
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="card shadow-sm border-0 mb-4">
+    <div class="card-header text-white" style="background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);">
+        <h5 class="mb-0">
+            <span class="text-white">
+                <i class="fas fa-chart-line me-2"></i>Truy vấn toàn cục
+            </span>
+        </h5>
+    </div>
+    <div class="card-body">
+        <div class="row g-3">
+            <div class="col-md-4">
+                <div class="d-grid">
+                    <a asp-controller="TruyVan" asp-action="Query1" class="btn btn-outline-primary">
+                        <i class="fas fa-university me-2"></i>Khoa của sinh viên
+                    </a>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="d-grid">
+                    <a asp-controller="TruyVan" asp-action="Query2" class="btn btn-outline-primary">
+                        <i class="fas fa-star me-2"></i>Điểm của sinh viên
+                    </a>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="d-grid">
+                    <a asp-controller="TruyVan" asp-action="Query3" class="btn btn-outline-primary">
+                        <i class="fas fa-trophy me-2"></i>Điểm TB cao nhất
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="card shadow-sm border-0">
+    <div class="card-header bg-light">
+        <h5 class="mb-0">
+            <i class="fas fa-info-circle me-2"></i>Giới thiệu hệ thống
+        </h5>
+    </div>
+    <div class="card-body">
+        <h6 class="fw-bold">Mô hình triển khai:</h6>
+        <ul class="mb-3">
+            <li><strong>Kiến trúc:</strong> Toàn cục duy nhất (Global Schema)</li>
+            <li><strong>Database:</strong> SQL Server với 4 database (StudentManagementGlobal, SiteA, SiteB, SiteC)</li>
+            <li><strong>Phân mảnh:</strong> Phân mảnh ngang (Horizontal Fragmentation) theo khoa</li>
+        </ul>
+        
+        <h6 class="fw-bold">Tính trong suốt:</h6>
+        <ul class="mb-0">
+            <li><strong>Trong suốt phân mảnh:</strong> Người dùng thao tác trên view toàn cục như thể chỉ có một bảng</li>
+            <li><strong>Trong suốt vị trí:</strong> Không cần biết dữ liệu lưu ở site nào, trigger tự động định tuyến</li>
+        </ul>
+    </div>
+</div>
+
+<style>
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+    }
+</style>

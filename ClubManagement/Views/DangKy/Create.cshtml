@@ -1,0 +1,105 @@
+@model ClubManagement.Models.DangKy
+
+@{
+    ViewData["Title"] = "Thêm đăng ký học";
+}
+
+<h1>Thêm đăng ký học</h1>
+
+<hr />
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            
+            <div class="form-group mb-3">
+                <label asp-for="MaSV" class="control-label"></label>
+                <select asp-for="MaSV" class="form-control">
+                    <option value="">-- Chọn sinh viên --</option>
+                    @foreach (var sv in ViewBag.DanhSachSinhVien)
+                    {
+                        <option value="@sv.MaSV">@sv.MaSV - @sv.HoTen</option>
+                    }
+                </select>
+                <span asp-validation-for="MaSV" class="text-danger"></span>
+            </div>
+            
+            <div class="form-group mb-3">
+                <label asp-for="MaMon" class="control-label"></label>
+                <input asp-for="MaMon" class="form-control" />
+                <span asp-validation-for="MaMon" class="text-danger"></span>
+            </div>
+            
+            <div class="form-group mb-3">
+                <label asp-for="Diem1" class="control-label"></label>
+                <input asp-for="Diem1" class="form-control" type="number" step="0.01" min="0" max="10" />
+                <span asp-validation-for="Diem1" class="text-danger"></span>
+            </div>
+            
+            <div class="form-group mb-3">
+                <label asp-for="Diem2" class="control-label"></label>
+                <input asp-for="Diem2" class="form-control" type="number" step="0.01" min="0" max="10" />
+                <span asp-validation-for="Diem2" class="text-danger"></span>
+            </div>
+            
+            <div class="form-group mb-3">
+                <label asp-for="Diem3" class="control-label"></label>
+                <input asp-for="Diem3" class="form-control" type="number" step="0.01" min="0" max="10" />
+                <span asp-validation-for="Diem3" class="text-danger"></span>
+            </div>
+            
+            <div class="form-group">
+                <input type="submit" value="Thêm" class="btn btn-primary" />
+                <a asp-action="Index" class="btn btn-secondary">Quay lại</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+    <script>
+        $(document).ready(function() {
+            var warningShown = false;
+            
+            function checkExisting() {
+                var maSV = $('#MaSV').val();
+                var maMon = $('#MaMon').val();
+                
+                if (maSV && maMon) {
+                    $.ajax({
+                        url: '@Url.Action("CheckExisting", "DangKy")',
+                        type: 'GET',
+                        data: { maSV: maSV, maMon: maMon },
+                        success: function(result) {
+                            if (result.exists) {
+                                if (!warningShown) {
+                                    var message = 'Môn đã có điểm (Điểm 1: ' + (result.diem1 || 0) + 
+                                                ', Điểm 2: ' + (result.diem2 || 0) + 
+                                                ', Điểm 3: ' + (result.diem3 || 0) + 
+                                                '). Nhập điểm sẽ thay thế điểm cũ!';
+                                    
+                                    if (!$('#warning-message').length) {
+                                        $('form').prepend('<div id="warning-message" class="alert alert-warning alert-dismissible fade show" role="alert">' +
+                                            '<strong>Cảnh báo!</strong> ' + message +
+                                            '<button type="button" class="btn-close" data-bs-dismiss="alert"></button>' +
+                                            '</div>');
+                                    }
+                                    warningShown = true;
+                                }
+                            } else {
+                                $('#warning-message').remove();
+                                warningShown = false;
+                            }
+                        }
+                    });
+                } else {
+                    $('#warning-message').remove();
+                    warningShown = false;
+                }
+            }
+            
+            $('#MaSV, #MaMon').on('change blur', checkExisting);
+        });
+    </script>
+}
